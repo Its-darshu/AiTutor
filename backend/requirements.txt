@@ -1,0 +1,72 @@
+# 🐍 Python Dependencies for Multimodal Personal Tutor Backend
+
+# Core Flask Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+Flask-SocketIO==5.3.6
+python-socketio==5.9.0
+
+# WSGI Server for Production
+gunicorn==21.2.0
+eventlet==0.33.3
+
+# Authentication & Security
+PyJWT==2.8.0
+requests==2.31.0
+cryptography==41.0.7
+
+# Firebase Integration
+firebase-admin==6.2.0
+google-cloud-firestore==2.13.1
+
+# Redis for Caching & Sessions
+redis==5.0.1
+redis-py-cluster==2.1.3
+
+# AI/ML Dependencies
+anthropic==0.3.11          # Claude Sonnet 4 API
+openai==0.28.1             # Fallback LLM option
+transformers==4.35.2       # Hugging Face models
+torch==2.1.1               # PyTorch for ML
+accelerate==0.24.1         # HF training acceleration
+peft==0.6.2                # LoRA fine-tuning
+datasets==2.14.6           # HF datasets
+tokenizers==0.15.0         # Fast tokenization
+
+# Text-to-Speech
+TTS==0.20.6                # Coqui TTS
+soundfile==0.12.1          # Audio file handling
+librosa==0.10.1            # Audio processing
+
+# Computer Vision
+diffusers==0.24.0          # Stable Diffusion
+Pillow==10.1.0             # Image processing
+opencv-python==4.8.1.78   # Image manipulation
+
+# Vector Embeddings & Search
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4           # Vector similarity search
+numpy==1.24.4
+
+# Data Processing
+pandas==2.1.3
+python-dotenv==1.0.0       # Environment variables
+pydantic==2.5.0            # Data validation
+marshmallow==3.20.1        # Serialization
+
+# Monitoring & Logging
+prometheus-flask-exporter==0.23.0
+structlog==23.2.0
+
+# Development & Testing
+pytest==7.4.3
+pytest-flask==1.3.0
+pytest-cov==4.1.0
+factory-boy==3.3.0         # Test data generation
+black==23.11.0             # Code formatting
+flake8==6.1.0              # Linting
+mypy==1.7.1                # Type checking
+
+# Production Utilities
+psutil==5.9.6              # System monitoring
+schedule==1.2.0            # Task scheduling
